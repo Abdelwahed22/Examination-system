@@ -1,0 +1,14 @@
+D:\ITI Training\Advanced C#\LABS\lab8\FinalPRoject\FinalPRoject\bin\Debug\net8.0\FinalPRoject.exe
+D:\ITI Training\Advanced C#\LABS\lab8\FinalPRoject\FinalPRoject\bin\Debug\net8.0\FinalPRoject.deps.json
+D:\ITI Training\Advanced C#\LABS\lab8\FinalPRoject\FinalPRoject\bin\Debug\net8.0\FinalPRoject.runtimeconfig.json
+D:\ITI Training\Advanced C#\LABS\lab8\FinalPRoject\FinalPRoject\bin\Debug\net8.0\FinalPRoject.dll
+D:\ITI Training\Advanced C#\LABS\lab8\FinalPRoject\FinalPRoject\bin\Debug\net8.0\FinalPRoject.pdb
+D:\ITI Training\Advanced C#\LABS\lab8\FinalPRoject\FinalPRoject\obj\Debug\net8.0\FinalPRoject.GeneratedMSBuildEditorConfig.editorconfig
+D:\ITI Training\Advanced C#\LABS\lab8\FinalPRoject\FinalPRoject\obj\Debug\net8.0\FinalPRoject.AssemblyInfoInputs.cache
+D:\ITI Training\Advanced C#\LABS\lab8\FinalPRoject\FinalPRoject\obj\Debug\net8.0\FinalPRoject.AssemblyInfo.cs
+D:\ITI Training\Advanced C#\LABS\lab8\FinalPRoject\FinalPRoject\obj\Debug\net8.0\FinalPRoject.csproj.CoreCompileInputs.cache
+D:\ITI Training\Advanced C#\LABS\lab8\FinalPRoject\FinalPRoject\obj\Debug\net8.0\FinalPRoject.dll
+D:\ITI Training\Advanced C#\LABS\lab8\FinalPRoject\FinalPRoject\obj\Debug\net8.0\refint\FinalPRoject.dll
+D:\ITI Training\Advanced C#\LABS\lab8\FinalPRoject\FinalPRoject\obj\Debug\net8.0\FinalPRoject.pdb
+D:\ITI Training\Advanced C#\LABS\lab8\FinalPRoject\FinalPRoject\obj\Debug\net8.0\FinalPRoject.genruntimeconfig.cache
+D:\ITI Training\Advanced C#\LABS\lab8\FinalPRoject\FinalPRoject\obj\Debug\net8.0\ref\FinalPRoject.dll

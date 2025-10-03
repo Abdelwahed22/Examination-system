@@ -1,0 +1,95 @@
+--- New Question Added ---
+Header: Question 1
+Body: Is C# a statically typed language?
+Marks: 5
+--------------------------
+--- New Question Added ---
+Header: Question 2
+Body: Which keyword is used to inherit from a class?
+Marks: 10
+--------------------------
+--- New Question Added ---
+Header: Question 1
+Body: Is C# a statically typed language?
+Marks: 5
+--------------------------
+--- New Question Added ---
+Header: Question 2
+Body: Which keyword is used to inherit from a class?
+Marks: 10
+--------------------------
+--- New Question Added ---
+Header: Question 1
+Body: Is C# a statically typed language?
+Marks: 5
+--------------------------
+--- New Question Added ---
+Header: Question 2
+Body: Which keyword is used to inherit from a class?
+Marks: 10
+--------------------------
+--- New Question Added ---
+Header: Question 1
+Body: Is C# a statically typed language?
+Marks: 5
+--------------------------
+--- New Question Added ---
+Header: Question 2
+Body: Which keyword is used to inherit from a class?
+Marks: 10
+--------------------------
+--- New Question Added ---
+Header: Question 1
+Body: Is C# a statically typed language?
+Marks: 5
+--------------------------
+--- New Question Added ---
+Header: Question 2
+Body: Which keyword is used to inherit from a class?
+Marks: 10
+--------------------------
+--- New Question Added ---
+Header: Question 1
+Body: Is C# a statically typed language?
+Marks: 5
+--------------------------
+--- New Question Added ---
+Header: Question 2
+Body: Which keyword is used to inherit from a class?
+Marks: 10
+--------------------------
+--- New Question Added ---
+Header: Question 3
+Body: Which of the following are value types in C#?
+Marks: 10
+--------------------------
+--- New Question Added ---
+Header: Question 1
+Body: Is C# a statically typed language?
+Marks: 5
+--------------------------
+--- New Question Added ---
+Header: Question 2
+Body: Which keyword is used to inherit from a class?
+Marks: 10
+--------------------------
+--- New Question Added ---
+Header: Question 3
+Body: Which of the following are value types in C#?
+Marks: 10
+--------------------------
+--- New Question Added ---
+Header: Question 1
+Body: Is C# a statically typed language?
+Marks: 5
+--------------------------
+--- New Question Added ---
+Header: Question 2
+Body: Which keyword is used to inherit from a class?
+Marks: 10
+--------------------------
+--- New Question Added ---
+Header: Question 3
+Body: Which of the following are value types in C#?
+Marks: 10
+--------------------------
